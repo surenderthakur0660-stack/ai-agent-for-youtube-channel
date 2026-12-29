@@ -35,6 +35,33 @@ Save credits, but never at the cost of quality:
 - The ending carries a message, then a short thank-you clip of the owner with like, comment and subscribe. Clothes and look match the story.
 - Audience: USA first, then other English-speaking countries, and the UAE.
 
+## Continuity and quality rules
+
+The video must feel like one real film crew shot it, in order, in one place.
+
+**Before making any clip**
+
+- One story with one punchline. Every scene leads to it, step by step; cut any scene that doesn't.
+- At most 3 places. The family home is the same house in every scene, childhood included.
+- Write a continuity sheet: for each scene the place, time of day, weather, light, clothes, props, where each person stands, and what they are doing when the scene begins and ends.
+- Make one picture of each place and use it with the character pictures in every scene set there, so walls, windows and furniture match.
+- When action carries on, start the next clip from the last frame of the one before. If someone walks somewhere, show the way in order.
+- When time or place changes, make it clear with one simple, soft transition.
+- Time every line first. Only one voice at a time, with a pause of at least 0.4 seconds between voices. The narrator never talks over a character or repeats a line.
+- Words, picture, place and sound in a scene must match.
+
+**After making the clips**
+
+- Look at every clip next to the ones before and after it: same faces, clothes, room, light and props; natural movement; correct hands and readable text.
+- Remake a clip that breaks the story. Don't hide it with a cut.
+
+**Before showing the final video**
+
+- Check the timeline for overlapping voices or subtitles, and check the spoken words.
+- Check for freezes, black frames, jumps, sudden loudness changes and wrong subtitles.
+- Render once at a time, then play the finished file through to be sure it isn't damaged.
+- Show it only when every check passes. If something can't be fixed, say so plainly.
+
 ## How a video is made
 
 - Scenes: vidIQ `vidiq_generate_video`, one call per scene, `minimax-h3`, 768p, 9:16, 6 credits a second.
