@@ -61,12 +61,12 @@ fc.append(f"[{e}:v]format=rgba,fade=in:st={a14:.2f}:d=0.5:alpha=1[ec];[{prev}][e
 bg=[]
 def lay(n,tr,vol,at,name,extra=''):
     fc.append(f"[{n}:a]{tr}aresample=48000,aformat=channel_layouts=stereo,{extra}volume={vol}dB,adelay={int(at*1000)}:all=1[{name}]"); bg.append(name)
-G={'s01':8,'s03':0,'s04':-4,'s06':0,'s07':-2,'s10':-8,'s11':0,'s12':1,'s13':-11}
+G={'s01':4,'s03':0,'s04':-4,'s06':0,'s07':-12,'s10':-13,'s11':0,'s12':1,'s13':-15}
 for i,(k,f,a,l) in enumerate(C):
     if k in G and hasaudio(f): lay(i,f"atrim={a}:{a+l},asetpts=PTS-STARTPTS,",G[k],st[k],f"c{i}",f"afade=in:d=0.25,afade=out:st={l-.4}:d=0.4,"+("loudnorm=I=-17:TP=-2," if k in HS else ""))
-S=[('pencil','s02',.3,-14,6.5),('taps','s05',1.0,-20,3),('taps','s05',4.2,-22,2),('clock','s05',0,-18,4),('clock','s05',3.6,-18,3),('sent','s06',3.4,-10,.3),('pen','s08',4.0,-10,2.4),('drawer','s09',.2,-14,1.8),('page','s09',4.2,-10,1.6),('page','s09',6.0,-12,1.6)]
-for j,(s,k,o,v,l) in enumerate(S): lay(add('-i',f'sfx/{s}.wav'),f"atrim=0:{l},",v,st[k]+o,f"s{j}")
-for j,(k,l,v) in enumerate([('s01',6.0,-12),('s04',6.6,-3),('s05',6.8,-12),('s08',7.2,-12)]):
+S=[('pencil','s02',.3,-23,6.5),('taps','s05',1.0,-25,3),('taps','s05',4.2,-27,2),('clock','s05',0,-24,4),('clock','s05',3.6,-24,3),('sent','s06',3.4,-14,.3),('pen','s08',4.0,-20,2.4),('drawer','s09',.2,-20,1.8),('page','s09',4.2,-17,1.6),('page','s09',6.0,-19,1.6)]
+for j,(s,k,o,v,l) in enumerate(S): lay(add('-i',f'sfx/{s}.wav'),f"atrim=0:{l},",v,st[k]+o,f"s{j}","lowpass=f=5000,afade=in:d=0.1,")
+for j,(k,l,v) in enumerate([('s01',6.0,-15),('s04',6.6,-7),('s05',6.8,-16),('s08',7.2,-16)]):
     lay(add('-i','audio/rain.wav'),f"atrim=0:{l},asetpts=PTS-STARTPTS,",v,st[k],f"r{j}",f"afade=in:d=0.4,afade=out:st={l-.6}:d=0.6,")
 nar=[]
 for i,k,o in N:
@@ -80,4 +80,7 @@ fc.append(f"[{m}:a]aresample=48000,aformat=channel_layouts=stereo,apad=whole_dur
 fc.append(f"[nm][bg][md]amix=inputs=3:normalize=0,atrim=0:{T:.2f},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,afade=out:st={T-1:.2f}:d=1[a]")
 print('total',round(T,2),{k:round(v,1) for k,v in st.items()})
 cmd=['ffmpeg','-y','-loglevel','error']+inp+['-filter_complex',';'.join(fc),'-map','[v]','-map','[a]','-t',f'{T:.2f}','-r','24','-c:v','libx264','-preset','medium','-crf','21','-pix_fmt','yuv420p','-c:a','aac','-b:a','256k','-movflags','+faststart','final.mp4']
+if 'sound' in sys.argv:  # new sound mix only, on the finished picture
+    n=add('-i','final.mp4'); keep=[x for x in fc if ':v]' not in x and 'xfade' not in x and 'overlay' not in x]
+    sys.exit(subprocess.call(['ffmpeg','-y','-loglevel','error']+inp+['-filter_complex',';'.join(keep),'-map',f'{n}:v','-map','[a]','-t',f'{T:.2f}','-c:v','copy','-c:a','aac','-b:a','256k','-movflags','+faststart','final-new-sound.mp4']))
 if 'go' in sys.argv: sys.exit(subprocess.call(cmd))

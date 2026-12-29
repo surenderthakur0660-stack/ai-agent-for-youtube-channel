@@ -10,7 +10,7 @@ __pycache__/
 venv/
 .venv/
 # Build output
-final.mp4
+final*.mp4
 build.log
 end.png
 # The channel owner's own face: kept out of this public repository

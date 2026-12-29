@@ -50,6 +50,13 @@ The video must feel like one real film crew shot it, in order, in one place.
 - Time every line first. Only one voice at a time, with a pause of at least 0.4 seconds between voices. The narrator never talks over a character or repeats a line.
 - Words, picture, place and sound in a scene must match.
 
+**Sound levels**
+
+- Voices and dialogue are the loudest thing and stay clear.
+- Small sounds (pen, pencil, footsteps, pages, typing, clock, phone buzz, crying breaths) are light: clearly there, never sharp or annoying. Not too low, not too high.
+- Keep their peaks about 20 dB or more under the voice peaks, soften the scratchy high part, and don't let one run on and on. A phone buzz or a sob may be a little higher, for a moment.
+- Measure them against the voice before showing the video.
+
 **After making the clips**
 
 - Look at every clip next to the ones before and after it: same faces, clothes, room, light and props; natural movement; correct hands and readable text.

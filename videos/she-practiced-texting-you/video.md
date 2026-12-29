@@ -11,6 +11,8 @@ node shot.js          # draws end.png, the thank-you overlay
 python3 build.py go   # writes final.mp4; without "go" it only prints the timeline and writes subs.ass
 ```
 
+`python3 build.py sound` puts a new sound mix on the finished `final.mp4` and writes `final-new-sound.mp4`.
+
 Two things are not in this repository and must be put back before building:
 
 - `clips/s14.mp4`: the owner's thank-you clip, left out because it shows their face.
