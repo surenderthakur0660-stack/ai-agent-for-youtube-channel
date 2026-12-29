@@ -8,7 +8,14 @@
 4. The agent joins everything into one video, with the owner's thank-you clip at the end, and shows it with the title, description, hashtags, tags and posting time.
 5. The owner approves the final video. **This is the second approval.** The agent then uploads and schedules it straight away.
 
-Budget: up to 750 vidIQ credits a video; the agent asks first if it needs more.
+Budget: up to 750 vidIQ credits a video; the agent asks first if it needs more. The owner adds credits when they run low.
+
+Save credits, but never at the cost of quality:
+
+- Write exact scene prompts so few scenes need remaking, and remake only the scene that is wrong.
+- Give each clip only the seconds the story needs.
+- Do the joining, subtitles, watermark, sound mix and 1080p finish with ffmpeg, which is free.
+- Use vidIQ's free sound effect library before making new sounds.
 
 ### If the owner doesn't reply
 
