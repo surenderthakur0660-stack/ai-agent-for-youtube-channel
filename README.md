@@ -10,4 +10,4 @@ An AI agent workflow for the YouTube channel [@skt-hr-studio](https://www.youtub
 
 | Video | Length | Status |
 |---|---|---|
-| [She Practiced Texting You](videos/she-practiced-texting-you/video.md) | 1:30 | Finished, waiting for YouTube verification |
+| [She Practiced Texting You](videos/she-practiced-texting-you/video.md) | 1:30 | [Scheduled](https://www.youtube.com/watch?v=EvnMoO4iqGo) for 2026-12-30 06:00 UAE |
