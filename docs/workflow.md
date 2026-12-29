@@ -8,12 +8,19 @@
 4. The agent joins everything into one video, with the owner's thank-you clip at the end, and shows it with the title, description, hashtags, tags and posting time.
 5. The owner approves the final video. **This is the second approval.** The agent then uploads and schedules it straight away.
 
-Nothing is uploaded before the owner has seen and approved the final video. Budget: up to 750 vidIQ credits a video; the agent asks first if it needs more.
+Budget: up to 750 vidIQ credits a video; the agent asks first if it needs more.
+
+### If the owner doesn't reply
+
+- **Ideas:** after 6 hours, the agent picks the most emotional idea that also suits the owner's closing clip, and makes it.
+- **Final video:** it is always shown in the chat first. After 6 hours with no reply at all, the agent schedules that exact video for the next 6:00 AM UAE slot.
+- Any reply about the video, such as a change, a question or "wait", stops this. The agent then needs a clear yes.
+- Nothing goes out on silence if a check failed or YouTube asks the owner to verify.
 
 ## House style
 
-- Heart-touching stories about parents and family, with full emotion. Model: [She Practiced Texting You](../videos/she-practiced-texting-you/video.md). Sundays can be longer.
-- 90 to 120 seconds, vertical 1080x1920.
+- Heart-touching stories about parents and family, with full emotion. Model: [She Practiced Texting You](../videos/she-practiced-texting-you/video.md).
+- 90 to 120 seconds, never longer, vertical 1080x1920.
 - Story, voice and dialogue in English with an American accent, American characters and homes.
 - Hindi subtitles on screen.
 - The same characters through one video, new characters for each new video.
