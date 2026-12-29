@@ -7,6 +7,7 @@
 3. The agent writes the script and makes the scenes, voiceover, music, sound effects and subtitles. It decides what suits the USA audience without asking.
 4. The agent joins everything into one video, with the owner's thank-you clip at the end, and shows it with the title, description, hashtags, tags and posting time.
 5. The owner approves the final video. **This is the second approval.** The agent then uploads and schedules it straight away.
+6. After every upload, the agent tells the owner how many credits the video used, how many are left, and about how many more videos that covers.
 
 Budget: up to 750 vidIQ credits a video; the agent asks first if it needs more. The owner adds credits when they run low.
 
