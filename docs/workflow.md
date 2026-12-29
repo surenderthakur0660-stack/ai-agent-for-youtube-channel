@@ -3,14 +3,16 @@
 ## Daily steps
 
 1. A scheduled task suggests ideas every day at 11:13 AM UAE time (3 a day; a weekly report and 5 ideas on Sundays).
-2. The channel owner picks one idea.
-3. The agent writes the script, then makes the scenes, voiceover, music, sound effects and subtitles.
-4. The agent shows the final video with its title, description, hashtags, tags and posting time.
-5. The agent uploads to YouTube **only after the owner says yes**.
+2. The channel owner picks one idea. **This is the first approval**, and the go-ahead to make the whole video.
+3. The agent writes the script and makes the scenes, voiceover, music, sound effects and subtitles. It decides what suits the USA audience without asking.
+4. The agent joins everything into one video, with the owner's thank-you clip at the end, and shows it with the title, description, hashtags, tags and posting time.
+5. The owner approves the final video. **This is the second approval.** The agent then uploads and schedules it straight away.
+
+Nothing is uploaded before the owner has seen and approved the final video. Budget: up to 750 vidIQ credits a video; the agent asks first if it needs more.
 
 ## House style
 
-- Heart-touching stories about parents and family. Sundays can be longer.
+- Heart-touching stories about parents and family, with full emotion. Model: [She Practiced Texting You](../videos/she-practiced-texting-you/video.md). Sundays can be longer.
 - 90 to 120 seconds, vertical 1080x1920.
 - Story, voice and dialogue in English with an American accent, American characters and homes.
 - Hindi subtitles on screen.
