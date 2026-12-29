@@ -1,0 +1,20 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+# Packages and caches
+node_modules/
+__pycache__/
+venv/
+.venv/
+# Build output
+final.mp4
+build.log
+end.png
+# The channel owner's own face: kept out of this public repository
+videos/*/clips/s14.mp4
+private/
+# vidIQ library sound effects: not ours to redistribute (ids are in video.md)
+videos/*/sfx/
