@@ -128,6 +128,12 @@ The video must feel like one real film crew shot it, in order, in one place.
 - Check the timeline for overlapping voices or subtitles, and check the spoken words.
 - Check for freezes, black frames, jumps, sudden loudness changes and wrong subtitles.
 - Render once at a time, then play the finished file through to be sure it isn't damaged.
+- Originality check, copyright and YouTube policy:
+  - The story, script and lines are written new for this video. Nothing is taken from another channel, film, song, book or viral post.
+  - Every picture, clip, voice and piece of music was made for this channel or comes from a library we may use. No song from outside.
+  - No real person except the owner, and no brand logos, film characters or famous voices.
+  - It passes the log test in "Every video must be different".
+  - Title, description and cover match the story, and the AI-content label is on.
 - Show it only when every check passes. If something can't be fixed, say so plainly.
 
 ## How a video is made
