@@ -25,14 +25,32 @@ Save credits, but never at the cost of quality:
 
 ### If the owner doesn't reply
 
-- **Ideas:** after 6 hours, the agent picks the most emotional idea that also suits the owner's closing clip, and makes it.
-- **Final video:** it is always shown in the chat first. After 6 hours with no reply at all, the agent schedules that exact video for the next 6:00 AM UAE slot.
+- **Ideas:** after 6 hours, the agent picks the strongest idea of that day's kind that also suits the owner's closing clip, and makes it.
+- **Final video:** it is always shown in the chat first. After 6 hours with no reply at all, the agent schedules that exact video for its slot in the weekly plan.
 - Any reply about the video, such as a change, a question or "wait", stops this. The agent then needs a clear yes.
 - Nothing goes out on silence if a check failed or YouTube asks the owner to verify.
 
+## Weekly plan
+
+The owner set this on 30 December 2026. One Short a day, at **8:00 PM New York time**, the strongest hour for Shorts in vidIQ's data on every day of the week. That is 5:00 AM UAE the next morning, and 4:00 AM UAE while the USA is on summer time (from 14 March 2027).
+
+| # | Kind | Goes out in the USA | In the UAE |
+|---|---|---|---|
+| 1 | Motivational | Monday 8 PM | Tuesday 5 AM |
+| 2 | Action | Tuesday 8 PM | Wednesday 5 AM |
+| 3 | Emotional | Wednesday 8 PM | Thursday 5 AM |
+| 4 | Comedy | Thursday 8 PM | Friday 5 AM |
+| 5 | Family love | Friday 8 PM | Saturday 5 AM |
+| 6 | Suspense | Saturday 8 PM | Sunday 5 AM |
+| 7 | Kindness | Sunday 8 PM | Monday 5 AM |
+
+- Ideas given on one day are for the next USA evening: Thursday's ideas are for Friday, kind 5. All ideas that day are of that kind.
+- Every kind keeps the house style, the YouTube guidelines and the thank-you clip. The mood of the ending fits the kind: a comedy ends on a laugh.
+- Action means rescue, courage and chases without gore, weapons near children, or stunts viewers could copy. Comedy never mocks a group of people. Suspense is never horror for shock.
+
 ## House style
 
-- Heart-touching stories about parents and family, with full emotion. [She Practiced Texting You](../videos/she-practiced-texting-you/video.md) sets the quality level. It is not a template: see [Every video must be different](#every-video-must-be-different).
+- One story with real feeling, of the kind the [weekly plan](#weekly-plan) gives for that day. [She Practiced Texting You](../videos/she-practiced-texting-you/video.md) sets the quality level. It is not a template: see [Every video must be different](#every-video-must-be-different).
 - 90 to 120 seconds, never longer, vertical 1080x1920. Vary the length inside that range.
 - Story, voice and dialogue in English with an American accent, American characters and homes.
 - Hindi subtitles on screen.
@@ -47,7 +65,7 @@ Save credits, but never at the cost of quality:
 - Sound-off test: after 3 seconds without sound, a viewer can tell who hurts and why. If not, redo the opening.
 - The way in changes every time: a spoken line, an object, an action, a sound, a question, or the end of the story first.
 - Title: specific and true to the story. Rotate the shape: a question, a plain statement, a line of dialogue, a number, an object. Never the same shape twice in a row, and no heart emoji by habit.
-- At most one Short a day. Family stays the theme; the feeling changes.
+- At most one Short a day. The kind of story follows the weekly plan.
 
 ## Every video must be different
 
@@ -164,4 +182,4 @@ The video must feel like one real film crew shot it, in order, in one place.
 - A character's line goes in `spokenLine`. Narration is one separate voiceover over the clips.
 - Text that must be readable, such as handwriting: make a still image first and use it as the start frame.
 - Assembly: `build.py` in the video folder, with ffmpeg.
-- Posting: a YouTube draft in vidIQ, Public, AI-content label on, 6:00 AM UAE by default.
+- Posting: a YouTube draft in vidIQ, Public, AI-content label on, in its slot from the weekly plan.
