@@ -36,13 +36,13 @@ The owner asked for this on 30 December 2026, built on this channel's own result
 
 | # | Kind | Goes out in New York | In the UAE (winter) |
 |---|---|---|---|
-| 1 | Motivational | Monday 9 AM | Monday 6 PM |
-| 2 | Emotional | Tuesday 9 AM | Tuesday 6 PM |
-| 3 | Parents and child | Wednesday 9 AM | Wednesday 6 PM |
-| 4 | Life lesson | Thursday 9 AM | Thursday 6 PM |
+| 1 | Motivational | Monday 8 PM | Tuesday 5 AM |
+| 2 | Emotional | Tuesday 8 PM | Wednesday 5 AM |
+| 3 | Parents and child | Wednesday 8 PM | Thursday 5 AM |
+| 4 | Life lesson | Thursday 8 PM | Friday 5 AM |
 | 5 | Father's love | Friday 8 PM | Saturday 5 AM |
 | 6 | Mother's love | Saturday 8 PM | Sunday 5 AM |
-| 7 | Grandparents and family | Sunday 9 AM | Sunday 6 PM |
+| 7 | Grandparents and family | Sunday 8 PM | Monday 5 AM |
 
 New York time is fixed. While the USA is on summer time (from 14 March 2027) the UAE times are one hour earlier. First slot: Friday 1 January 2027, kind 5.
 
@@ -57,7 +57,7 @@ Why, from the 55 Shorts up to 30 December 2026:
 | Mystery, kindness, other | 4 | 13 | 12 | 0 |
 
 - The three best Shorts went out at 9 AM, 9 AM and 6 AM New York time. None of the 12 posted between 7 PM and 11 PM there passed 74 views. The typical video did about the same at both times, so the topic matters more than the hour.
-- Friday and Saturday 8 PM is a test of vidIQ's best USA hours. Compare the two times every Sunday, and change the plan when at least 4 weeks of results say so.
+- The owner chose the American audience's peak time for every video: 8 PM New York, the strongest hour for Shorts on every day in vidIQ's data for English channels. Every Sunday, compare the results with the older 9 AM Shorts, and suggest a change only when at least 4 weeks of results say so.
 - Ideas given on one day are for the next USA day: Thursday's ideas are for Friday, kind 5. All ideas that day are of that kind.
 - These kinds are close to each other, so each has its own feeling and they must not look alike:
   - 1 Motivational: courage, not giving up. Someone gets up again.
