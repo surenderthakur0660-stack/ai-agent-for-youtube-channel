@@ -27,21 +27,74 @@ Save credits, but never at the cost of quality:
 
 ## House style
 
-- Heart-touching stories about parents and family, with full emotion. Model: [She Practiced Texting You](../videos/she-practiced-texting-you/video.md).
-- 90 to 120 seconds, never longer, vertical 1080x1920.
+- Heart-touching stories about parents and family, with full emotion. [She Practiced Texting You](../videos/she-practiced-texting-you/video.md) sets the quality level. It is not a template: see [Every video must be different](#every-video-must-be-different).
+- 90 to 120 seconds, never longer, vertical 1080x1920. Vary the length inside that range.
 - Story, voice and dialogue in English with an American accent, American characters and homes.
 - Hindi subtitles on screen.
 - The same characters through one video, new characters for each new video.
 - `@SKT-HR-Studio` watermark from start to end.
-- The ending carries a message, then a short thank-you clip of the owner with like, comment and subscribe. Clothes and look match the story.
+- The ending carries a message, then a short thank-you clip of the owner with like, comment and subscribe. Clothes and look match the story. The message, the thank-you words, the place, the shot and the gesture change every time.
 - Audience: USA first, then other English-speaking countries, and the UAE.
 
 ## Opening and title
 
 - The most painful line comes in the first 2 seconds, spoken and in large English text on screen. No logo, greeting or slow build-up.
 - Sound-off test: after 3 seconds without sound, a viewer can tell who hurts and why. If not, redo the opening.
-- Title: one specific question the viewer answers in their head, such as "Did You Know Theirs?". This is a test: the best Short used one, but the second and third best did not.
-- At most one Short a day. Stay with parents, regret and love.
+- The way in changes every time: a spoken line, an object, an action, a sound, a question, or the end of the story first.
+- Title: specific and true to the story. Rotate the shape: a question, a plain statement, a line of dialogue, a number, an object. Never the same shape twice in a row, and no heart emoji by habit.
+- At most one Short a day. Family stays the theme; the feeling changes.
+
+## Every video must be different
+
+The owner made these rules standing orders on 30 December 2026. They come from [this video](https://youtu.be/kdkdElWMNyI), 13:30 to the end. YouTube can refuse or remove monetization when much of a channel looks made from one mould, so it is the whole channel that counts, not one video.
+
+1. **Change the structure.** Start, develop and end each story in a different way. A new thumbnail colour or first line is not enough. Never reuse one script prompt.
+2. **Vary the channel page.** Rotate the cover (two halves, large text, a small box in a corner, a clean close-up) and the title shape.
+3. **Keep the channel description honest and specific:** what makes this channel different and what a viewer gets.
+4. **Don't turn a hit into a template.** One follow-up is fine.
+5. **Keep every project file:** script, build files, voiceovers, music and clips, as proof of the work.
+6. **Put something original in every video:** a real memory, a fresh idea, a point of view. Never copy another channel's story.
+7. **Emotion must be earned, not a formula.** Regret can't lead every time. Use pride, humour, gratitude, forgiveness, surprise and hope too.
+
+**From the first second to the last, everything changes at least a little in every video** (the owner's words: "everything should change, not similar, first to end"):
+
+- Opening: the way in, the first shot, and the style and position of the large text.
+- People and home: new faces, ages, jobs, house, season and time of day.
+- Story: order of events, number of scenes, plot turn, length.
+- Voice: narrator voice, or a character tells it, or dialogue carries it.
+- Picture: colours, light, camera distance and movement, transitions.
+- Sound: new music each time, never the same track twice; new small sounds.
+- Ending: last shot, message, and the owner's thank-you clip (words, clothes, place, gesture, button layout).
+- Page: title shape, description wording, cover.
+
+Only these stay: English speech with Hindi subtitles, the watermark, the quality checks, and having a thank-you clip.
+
+**Before giving ideas,** read the log below. A new video must differ from each of the last three in at least five of the log's columns, and never share both the plot turn and the ending with one of them.
+
+| Video | Who | Opens with | Plot turn | Feeling | Told by | Music | Ends with | Title shape |
+|---|---|---|---|---|---|---|---|---|
+| She Practiced Texting You | Mom and son | Narrator over a notebook | Son finds what she hid | Regret | Brian, "you" | Piano A | Hug, "call her" | Statement |
+| Who Was Your Mom Waiting For at Midnight? | Mom and son | Narrator over Mom alone | Son remembers and goes home | Regret | Brian, "you" | Piano A | Hug, "call her" | Question |
+
+These two are close to each other. The next video must not be a lonely mother, a busy son and a trip home, and must not use this narrator or music.
+
+**Every Sunday,** look at the last 30 videos as a reviewer would and answer:
+
+1. How many titles share one pattern? 25 of 30 is dangerous.
+2. Do the covers, side by side, share one design, colour or layout?
+3. Do any two videos have the same start, middle and end?
+4. Could a stranger say how two of them differ?
+5. Does the channel description say why this channel is different?
+6. What in each video is the owner's own?
+
+If more than half the answers are bad, fix that before making more of the same.
+
+**If the channel ever loses monetization**
+
+- Read which reason YouTube gave (reused, inauthentic, or unsatisfying content) before doing anything.
+- Don't start a new channel, move to another channel, or send viewers to one to get around it. YouTube can close all the owner's channels.
+- Appeal calmly, answer the exact reason, and show the real process: scripts, timeline, project files, voice recordings. Never delete the appeal video.
+- Change the channel's structure as well, or it can be flagged again.
 
 ## Continuity and quality rules
 

@@ -58,7 +58,7 @@ Narrator voice: Brian (`nPczCjzI2devNBz1zQrb`). Music: the generated piano from 
 
 - **Title:** Who Was Your Mom Waiting For at Midnight? 💔 #shorts
 - **Settings:** Public, AI-content label on
-- **Planned time:** 2027-01-01 06:00 UAE (2026-12-31 21:00 New York), after the owner approves
+- **Planned time:** 2027-01-01 06:00 UAE (2026-12-31 21:00 New York), approved and scheduled
 - **Tags:** new year's eve, new year story, mother's love, mother and son, call your mom, heart touching story, emotional short film, family story, unconditional love, mom and son story, short film, youtube shorts
 
 Description:
