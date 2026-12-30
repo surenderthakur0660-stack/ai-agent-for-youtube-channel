@@ -4,7 +4,12 @@
 
 1. A scheduled task suggests ideas every day at 11:13 AM UAE time (3 a day; a weekly report and 5 ideas on Sundays).
 2. The channel owner picks one idea. **This is the first approval**, and the go-ahead to make the whole video.
-3. The agent writes the script and makes the scenes, voiceover, music, sound effects and subtitles. It decides what suits the USA audience without asking.
+3. The agent writes the script, then **stops for the check before making**. No credits are spent until every answer is yes:
+   - Does the script and the scene list pass every line of [YouTube guidelines](#youtube-guidelines)? Look at each child, drink, object and action in each scene.
+   - Is it original, and different enough by the log in [Every video must be different](#every-video-must-be-different)?
+   - Is there one story, one punchline, and matching places in order?
+
+   Then it makes the scenes, voiceover, music, sound effects and subtitles. It decides what suits the USA audience without asking.
 4. The agent joins everything into one video, with the owner's thank-you clip at the end, and shows it with the title, description, hashtags, tags and posting time.
 5. The owner approves the final video. **This is the second approval.** The agent then uploads and schedules it straight away.
 6. After every upload, the agent tells the owner how many credits the video used, how many are left, and about how many more videos that covers.

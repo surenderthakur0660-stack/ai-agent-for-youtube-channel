@@ -11,4 +11,4 @@ An AI agent workflow for the YouTube channel [@skt-hr-studio](https://www.youtub
 | Video | Length | Status |
 |---|---|---|
 | [She Practiced Texting You](videos/she-practiced-texting-you/video.md) | 1:30 | [Published](https://www.youtube.com/watch?v=S74Lr8GraLE) 2026-12-30 06:00 UAE |
-| [Who Was Your Mom Waiting For at Midnight?](videos/who-was-your-mom-waiting-for/video.md) | 1:31 | [Scheduled](https://www.youtube.com/watch?v=VODxFEb84SU) for 2027-01-01 06:00 UAE |
+| [Who Was Your Mom Waiting For at Midnight?](videos/who-was-your-mom-waiting-for/video.md) | 1:31 | [Scheduled](https://www.youtube.com/watch?v=seWekNXlMl0) for 2027-01-01 06:00 UAE |
