@@ -36,6 +36,13 @@ Save credits, but never at the cost of quality:
 - The ending carries a message, then a short thank-you clip of the owner with like, comment and subscribe. Clothes and look match the story.
 - Audience: USA first, then other English-speaking countries, and the UAE.
 
+## Opening and title
+
+- The most painful line comes in the first 2 seconds, spoken and in large English text on screen. No logo, greeting or slow build-up.
+- Sound-off test: after 3 seconds without sound, a viewer can tell who hurts and why. If not, redo the opening.
+- Title: one specific question the viewer answers in their head, such as "Did You Know Theirs?". This is a test: the best Short used one, but the second and third best did not.
+- At most one Short a day. Stay with parents, regret and love.
+
 ## Continuity and quality rules
 
 The video must feel like one real film crew shot it, in order, in one place.
