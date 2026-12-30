@@ -32,17 +32,17 @@ Save credits, but never at the cost of quality:
 
 ## Weekly plan
 
-The owner asked for this on 30 December 2026, built on this channel's own results. One Short per USA day.
+The owner asked for this on 30 December 2026, built on this channel's own results, with only kinds like motivational, emotional, and parents and child. No action, comedy or fantasy. One Short per USA day.
 
 | # | Kind | Goes out in New York | In the UAE (winter) |
 |---|---|---|---|
 | 1 | Motivational | Monday 9 AM | Monday 6 PM |
-| 2 | Action | Tuesday 9 AM | Tuesday 6 PM |
-| 3 | Emotional | Wednesday 9 AM | Wednesday 6 PM |
-| 4 | Comedy | Thursday 9 AM | Thursday 6 PM |
-| 5 | Family love | Friday 8 PM | Saturday 5 AM |
-| 6 | Fantasy adventure | Saturday 8 PM | Sunday 5 AM |
-| 7 | Mom and Dad | Sunday 9 AM | Sunday 6 PM |
+| 2 | Emotional | Tuesday 9 AM | Tuesday 6 PM |
+| 3 | Parents and child | Wednesday 9 AM | Wednesday 6 PM |
+| 4 | Life lesson | Thursday 9 AM | Thursday 6 PM |
+| 5 | Father's love | Friday 8 PM | Saturday 5 AM |
+| 6 | Mother's love | Saturday 8 PM | Sunday 5 AM |
+| 7 | Grandparents and family | Sunday 9 AM | Sunday 6 PM |
 
 New York time is fixed. While the USA is on summer time (from 14 March 2027) the UAE times are one hour earlier. First slot: Friday 1 January 2027, kind 5.
 
@@ -59,9 +59,15 @@ Why, from the 55 Shorts up to 30 December 2026:
 - The three best Shorts went out at 9 AM, 9 AM and 6 AM New York time. None of the 12 posted between 7 PM and 11 PM there passed 74 views. The typical video did about the same at both times, so the topic matters more than the hour.
 - Friday and Saturday 8 PM is a test of vidIQ's best USA hours. Compare the two times every Sunday, and change the plan when at least 4 weeks of results say so.
 - Ideas given on one day are for the next USA day: Thursday's ideas are for Friday, kind 5. All ideas that day are of that kind.
-- Kinds 3, 5 and 7 are all family feelings, so they must not feel alike: 3 is one strong emotion, 5 is warmth and joy, 7 is a mother's or father's own story.
-- Every kind keeps the house style, the YouTube guidelines and the thank-you clip. The mood of the ending fits the kind: a comedy ends on a laugh.
-- Action and fantasy: rescue, courage, dragons, robots. No gore, no weapons near children, no stunts viewers could copy, no characters or worlds from films or games. Comedy is in English for the USA and never mocks a group of people.
+- These kinds are close to each other, so each has its own feeling and they must not look alike:
+  - 1 Motivational: courage, not giving up. Someone gets up again.
+  - 2 Emotional: one strong emotion, not always sad. Friends, neighbours, teachers or couples, not only parents.
+  - 3 Parents and child: a young child and a parent, small daily moments, often warm or funny.
+  - 4 Life lesson: a choice and what it teaches, told without preaching.
+  - 5 Father's love: quiet love shown by what he does.
+  - 6 Mother's love: warmth, pride, humour, not only waiting and regret.
+  - 7 Grandparents and family: several generations together, tradition, gratitude.
+- Every kind keeps the house style, the YouTube guidelines and the thank-you clip. The mood of the ending fits the kind.
 
 ## House style
 
