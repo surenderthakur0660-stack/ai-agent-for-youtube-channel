@@ -69,7 +69,7 @@ The owner made these rules standing orders on 30 December 2026. They come from [
 
 Only these stay: English speech with Hindi subtitles, the watermark, the quality checks, and having a thank-you clip.
 
-**Before giving ideas,** read the log below. A new video must differ from each of the last three in at least five of the log's columns, and never share both the plot turn and the ending with one of them.
+**Before giving ideas,** check each idea against [YouTube guidelines](#youtube-guidelines) and drop any that could bring a strike or hurt monetization. The owner's standing order: always follow YouTube's policies. Then read the log below. A new video must differ from each of the last three in at least five of the log's columns, and never share both the plot turn and the ending with one of them.
 
 | Video | Who | Opens with | Plot turn | Feeling | Told by | Music | Ends with | Title shape |
 |---|---|---|---|---|---|---|---|---|
@@ -95,6 +95,21 @@ If more than half the answers are bad, fix that before making more of the same.
 - Don't start a new channel, move to another channel, or send viewers to one to get around it. YouTube can close all the owner's channels.
 - Appeal calmly, answer the exact reason, and show the real process: scripts, timeline, project files, voice recordings. Never delete the appeal video.
 - Change the channel's structure as well, or it can be flagged again.
+
+## YouTube guidelines
+
+Check the script before making any clip, and the finished video before showing it. Official pages: [Community Guidelines](https://support.google.com/youtube/answer/9288567), [child safety](https://support.google.com/youtube/answer/2801999), [monetization](https://support.google.com/youtube/answer/1311392), [spam](https://support.google.com/youtube/answer/2801973). The pages win if they differ from this list.
+
+- **Children:** a child never holds, drinks or sleeps beside alcohol or anything that looks like it, and is never near tobacco, vapes, drugs, weapons, fireworks or danger. Nobody hits, humiliates or threatens a child. Children wear ordinary full clothes. Give children milk, cocoa or juice in a mug or a plain cup.
+- **Harm:** no suicide or self-harm, no graphic injury, no violence shown for shock. Illness and loss are shown gently.
+- **Respect:** nobody is mocked or hated for religion, nation, race, disability, age or gender. No bullying.
+- **Truth:** no false health, money, election or news claims, and no "true story" label unless it is true.
+- **Adult content:** no nudity or sexual content, no strong swearing.
+- **Spam and tricks:** no misleading title, cover or tags, no fake engagement, no sub-for-sub, no mass-produced copies, no suspicious links.
+- **Impersonation:** no real person's face or voice except the owner's, no pretending to be another channel or company.
+- **AI label:** always on for realistic AI scenes. The label does not excuse breaking another rule.
+
+If a scene is doubtful, change it. Don't wait for a warning.
 
 ## Continuity and quality rules
 
@@ -134,6 +149,7 @@ The video must feel like one real film crew shot it, in order, in one place.
   - No real person except the owner, and no brand logos, film characters or famous voices.
   - It passes the log test in "Every video must be different".
   - Title, description and cover match the story, and the AI-content label is on.
+- Community Guidelines check: every line of [YouTube guidelines](#youtube-guidelines) below. Do it on the script first, then on the finished scenes.
 - Show it only when every check passes. If something can't be fixed, say so plainly.
 
 ## How a video is made

@@ -1,7 +1,7 @@
 import os,subprocess,sys
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 C=[ # id,file,trim start,len
-('s01','clips/s01.mp4',0,6.5),('s02','clips/s02.mp4',0,5.16),('s03','clips/s03.mp4',.9,6.0),('s04','clips/s04.mp4',.8,5.2),('s05','clips/s05.mp4',0,5.6),
+('s01','clips/s01a.mp4',0,8.7),('s03','clips/s03.mp4',.9,6.0),('s04','clips/s04a.mp4',0,5.3),('s05','clips/s05.mp4',0,5.6),
 ('s06','clips/s06a.mp4',0,5.2),('s07','clips/s07.mp4',0,6.5),('s08','clips/s08b.mp4',0,5.14),('s09','clips/s09.mp4',0,6.5),('s10','clips/s10.mp4',0,6.5),
 ('s11','clips/s11.mp4',0,7.25),('s12','clips/s12.mp4',1.0,6.95),('s13','clips/s13b.mp4',0,5.14),('s14a','clips/s14a.mp4',0,6.1),('s14b','clips/s14b.mp4',0,6.25),
 ('s15','clips/owner.mp4',0,9.4)]
@@ -13,7 +13,7 @@ T=t+X
 def hasaudio(f): return 'audio' in subprocess.run(['ffprobe','-v','error','-show_entries','stream=codec_type','-of','csv=p=0',f],capture_output=True,text=True).stdout
 def dur(f): return float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout)
 # narration: idx,scene,offset
-N=[(0,'s01',.3),(1,'s02',1.2),(2,'s04',.7),(3,'s05',.8),(4,'s06',.7),(5,'s07',1.0),(6,'s08',1.0),(7,'s09',.9),(8,'s10',.9),(9,'s11',1.2),(10,'s14a',.35),(11,'s15',.8)]
+N=[(0,'s01',.3),(1,'s01',5.45),(2,'s04',.7),(3,'s05',.8),(4,'s06',.7),(5,'s07',1.0),(6,'s08',1.0),(7,'s09',.9),(8,'s10',.9),(9,'s11',1.2),(10,'s14a',.35),(11,'s15',.8)]
 SP=eval(open('speech.txt').read()) # spoken line times inside clip (after trim)
 HI={0:["वह अकेली रहती थीं। पर हर न्यू ईयर की रात,\\Nवह दो गिलास सजाती थीं।"],
 1:["एक अपने लिए।\\Nऔर एक तुम्हारे लिए।"],
@@ -70,8 +70,8 @@ G={'s03':0,'s12':0,'s13':0} # only the spoken lines use the clips' own sound
 for i,(k,f,a,l) in enumerate(C):
     if k in G and hasaudio(f): lay(i,f"atrim={a}:{a+l},asetpts=PTS-STARTPTS,",G[k],st[k],f"c{i}",f"afade=in:d=0.25,afade=out:st={l-.25}:d=0.25,"+("loudnorm=I=-17:TP=-2," if k in HS else ""))
 # small sounds: name, scene, offset, peak level in dBFS (the voices peak near -2), length
-S=[('flame',k,0,-31,l) for k,f,a,l in C if k in('s01','s02','s03','s04','s06','s08','s11','s12','s13','s14a','s14b')]
-S+=[('clink','s02',3.3,-24,1.1),('party','s05',0,-25,5.6),('clock','s06',.2,-25,4),('party','s07',0,-26,6.5),('buzz','s07',1.2,-23,1.2),('clock','s08',.4,-26,4),
+S=[('flame',k,0,-31,l) for k,f,a,l in C if k in('s01','s03','s04','s06','s08','s11','s12','s13','s14a','s14b')]
+S+=[('party','s05',0,-25,5.6),('clock','s06',.2,-25,4),('party','s07',0,-26,6.5),('buzz','s07',1.2,-23,1.2),('clock','s08',.4,-26,4),
 ('party','s09',0,-29,6.5),('wind','s10',0,-28,6.5),('snow','s10',.2,-24,5.8),('door','s11',.1,-26,2.6),('clink','s14a',2.9,-24,1.1),('fire','s14a',5.0,-26,6.6)]
 def peak(s): return float(subprocess.run(f"ffmpeg -i sfx/{s}.wav -af lowpass=f=5000,volumedetect -f null -",shell=True,capture_output=True,text=True).stderr.split('max_volume: ')[1].split()[0])
 PK={s:peak(s) for s in {x[0] for x in S}}

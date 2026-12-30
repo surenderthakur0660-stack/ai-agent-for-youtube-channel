@@ -1,6 +1,6 @@
 # Who Was Your Mom Waiting For at Midnight?
 
-93 seconds, 1080x1920, 24 fps.
+91 seconds, 1080x1920, 24 fps.
 
 ## Build
 
@@ -30,16 +30,18 @@ Not in this repository, and must be put back before building:
 
 `s06a`, `s14a` and `s14b` are slowed and cropped cuts of `s06` and `s14`. They hide a white patch in the window and a wall that changed.
 
+`s01a` is `s01` slowed. `s04a` is `s04` cropped so no drinks are near the sleeping child. `s02`, where the child holds a glass, is not used, because of YouTube's child safety policy.
+
 ## Script
 
 The Hindi subtitles are in `build.py`. Places: the living room, a rooftop party, the front of the house. Childhood is in the same living room.
 
 | # | Clip | Picture | Words |
 |---|---|---|---|
-| 1 | s01 | Mom, 70, touches the second glass | Narrator: She lived alone. But every New Year's Eve, she set out two glasses. |
-| 2 | s02 | Thirty years ago, Mom and her boy clink glasses | Narrator: One for her. And one for you. |
+| 1 | s01a | Mom, 70, touches the second glass | Narrator: She lived alone. But every New Year's Eve, she set out two glasses. |
+| 2 | s01a | The same shot, slowed: she touches the second glass | Narrator: One for her. And one for you. |
 | 3 | s03 | The boy, close | Boy: Every year, Mom. You and me. Promise? |
-| 4 | s04 | He falls asleep on her | Narrator: You always fell asleep before midnight. She never did. |
+| 4 | s04a | He falls asleep on her | Narrator: You always fell asleep before midnight. She never did. |
 | 5 | s05 | The son, 36, laughs at a rooftop party | Narrator: Then you grew up. And midnight belonged to your friends. |
 | 6 | s06a | Mom looks at the clock, then the phone | Narrator: She watched the clock. Then the phone. Just in case. |
 | 7 | s07 | He looks at his phone and puts it away | Narrator: You always meant to call. You always said, tomorrow. |
@@ -58,7 +60,7 @@ Narrator voice: Brian (`nPczCjzI2devNBz1zQrb`). Music: the generated piano from 
 
 - **Title:** Who Was Your Mom Waiting For at Midnight? 💔 #shorts
 - **Settings:** Public, AI-content label on
-- **Planned time:** 2027-01-01 06:00 UAE (2026-12-31 21:00 New York), approved and scheduled
+- **Planned time:** 2027-01-01 06:00 UAE (2026-12-31 21:00 New York), first version scheduled; the safer version waits for the owner's yes
 - **Tags:** new year's eve, new year story, mother's love, mother and son, call your mom, heart touching story, emotional short film, family story, unconditional love, mom and son story, short film, youtube shorts
 
 Description:
