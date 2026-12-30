@@ -32,21 +32,36 @@ Save credits, but never at the cost of quality:
 
 ## Weekly plan
 
-The owner set this on 30 December 2026. One Short a day, at **8:00 PM New York time**, the strongest hour for Shorts in vidIQ's data on every day of the week. That is 5:00 AM UAE the next morning, and 4:00 AM UAE while the USA is on summer time (from 14 March 2027).
+The owner asked for this on 30 December 2026, built on this channel's own results. One Short per USA day.
 
-| # | Kind | Goes out in the USA | In the UAE |
+| # | Kind | Goes out in New York | In the UAE (winter) |
 |---|---|---|---|
-| 1 | Motivational | Monday 8 PM | Tuesday 5 AM |
-| 2 | Action | Tuesday 8 PM | Wednesday 5 AM |
-| 3 | Emotional | Wednesday 8 PM | Thursday 5 AM |
-| 4 | Comedy | Thursday 8 PM | Friday 5 AM |
+| 1 | Motivational | Monday 9 AM | Monday 6 PM |
+| 2 | Action | Tuesday 9 AM | Tuesday 6 PM |
+| 3 | Emotional | Wednesday 9 AM | Wednesday 6 PM |
+| 4 | Comedy | Thursday 9 AM | Thursday 6 PM |
 | 5 | Family love | Friday 8 PM | Saturday 5 AM |
-| 6 | Suspense | Saturday 8 PM | Sunday 5 AM |
-| 7 | Kindness | Sunday 8 PM | Monday 5 AM |
+| 6 | Fantasy adventure | Saturday 8 PM | Sunday 5 AM |
+| 7 | Mom and Dad | Sunday 9 AM | Sunday 6 PM |
 
-- Ideas given on one day are for the next USA evening: Thursday's ideas are for Friday, kind 5. All ideas that day are of that kind.
+New York time is fixed. While the USA is on summer time (from 14 March 2027) the UAE times are one hour earlier. First slot: Friday 1 January 2027, kind 5.
+
+Why, from the 55 Shorts up to 30 December 2026:
+
+| Kind | Shorts | Average views | Typical (median) views | New subscribers |
+|---|---|---|---|---|
+| Family and emotional | 28 | 118 | 38 | 13 |
+| Action and fantasy | 4 | 101 | 66 | 0 |
+| Motivation | 13 | 46 | 21 | 2 |
+| Comedy | 6 | 33 | 25 | 0 |
+| Mystery, kindness, other | 4 | 13 | 12 | 0 |
+
+- The three best Shorts went out at 9 AM, 9 AM and 6 AM New York time. None of the 12 posted between 7 PM and 11 PM there passed 74 views. The typical video did about the same at both times, so the topic matters more than the hour.
+- Friday and Saturday 8 PM is a test of vidIQ's best USA hours. Compare the two times every Sunday, and change the plan when at least 4 weeks of results say so.
+- Ideas given on one day are for the next USA day: Thursday's ideas are for Friday, kind 5. All ideas that day are of that kind.
+- Kinds 3, 5 and 7 are all family feelings, so they must not feel alike: 3 is one strong emotion, 5 is warmth and joy, 7 is a mother's or father's own story.
 - Every kind keeps the house style, the YouTube guidelines and the thank-you clip. The mood of the ending fits the kind: a comedy ends on a laugh.
-- Action means rescue, courage and chases without gore, weapons near children, or stunts viewers could copy. Comedy never mocks a group of people. Suspense is never horror for shock.
+- Action and fantasy: rescue, courage, dragons, robots. No gore, no weapons near children, no stunts viewers could copy, no characters or worlds from films or games. Comedy is in English for the USA and never mocks a group of people.
 
 ## House style
 
