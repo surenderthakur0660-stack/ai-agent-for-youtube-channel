@@ -1,0 +1,26 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: H,Noto Sans Devanagari,82,&H00FFFFFF,&H0,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,50,50,430,1
+Style: B,Noto Serif Devanagari,100,&H00FFFFFF,&H0,&H00201008,&H90000000,-1,0,0,0,100,100,0,0,1,5,3,8,50,50,230,1
+Style: E,Noto Serif,96,&H00FFFFFF,&H0,&H00201008,&H90000000,-1,0,0,0,100,100,0,0,1,5,3,8,50,50,240,1
+Style: W,Noto Sans,40,&H38FFFFFF,&H0,&H90000000,&H0,-1,0,0,0,100,100,1,0,1,2,0,9,50,50,110,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:00.00,0:00:39.60,W,,0,0,0,,@SKT-HR-Studio
+Dialogue: 1,0:00:00.30,0:00:01.62,H,,0,0,0,,{\fad(200,200)}प्यारे अमेरिका।
+Dialogue: 1,0:00:01.62,0:00:05.99,H,,0,0,0,,{\fad(200,200)}पाँच मिनट में, यहाँ {\fs60}UAE{\fs82} में\N2027 शुरू हो जाएगा।
+Dialogue: 1,0:00:06.50,0:00:09.86,H,,0,0,0,,{\fad(200,200)}न्यूयॉर्क, तुम्हारे पास\Nअब भी नौ घंटे बाक़ी हैं।
+Dialogue: 1,0:00:10.60,0:00:12.84,H,,0,0,0,,{\fad(200,200)}तो उसे फ़ोन करो,\Nजिससे तुम बच रहे थे।
+Dialogue: 1,0:00:15.15,0:00:17.62,H,,0,0,0,,{\fad(200,200)}वह धन्यवाद कह दो,\Nजो दिल में रखा था।
+Dialogue: 1,0:00:19.80,0:00:23.32,H,,0,0,0,,{\fad(200,200)}और ख़ुद को माफ़ कर दो,\Nबस किसी एक बात के लिए।
+Dialogue: 1,0:00:24.40,0:00:27.76,H,,0,0,0,,{\fad(200,200)}पहले हम चलते हैं।\Nतुम्हारे लिए रोशनी जलती रहेगी।
+Dialogue: 1,0:00:30.10,0:00:34.36,H,,0,0,0,,{\fad(200,200)}{\fs60}UAE{\fs82} से, नया साल मुबारक हो।\Nबताइए, आप कहाँ से देख रहे हैं?
+Dialogue: 1,0:00:34.36,0:00:38.19,H,,0,0,0,,{\fad(200,200)}लाइक और सब्सक्राइब कीजिए।\N2027 में मिलते हैं।
+Dialogue: 1,0:00:00.10,0:00:05.90,E,,0,0,0,,{\fad(0,350)}{\fs150\c&H5CD0FF&}11:55 PM{\c&HFFFFFF&\fs84}\Nin the UAE
+Dialogue: 1,0:00:06.40,0:00:10.20,E,,0,0,0,,{\fad(300,350)}{\fs150\c&H5CD0FF&}2:55 PM{\c&HFFFFFF&\fs84}\Nin New York
+Dialogue: 1,0:00:25.00,0:00:29.70,E,,0,0,0,,{\fad(300,350)}{\fs104}Happy New Year\N{\fs190\c&H5CD0FF&}2027
