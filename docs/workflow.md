@@ -119,8 +119,10 @@ Only these stay: English speech with Hindi subtitles, the watermark, the quality
 |---|---|---|---|---|---|---|---|---|
 | She Practiced Texting You | Mom and son | Narrator over a notebook | Son finds what she hid | Regret | Brian, "you" | Piano A | Hug, "call her" | Statement |
 | Who Was Your Mom Waiting For at Midnight? | Mom and son | Narrator over Mom alone | Son remembers and goes home | Regret | Brian, "you" | Piano A | Hug, "call her" | Question |
+| Dear America, It's 11:55 PM in the UAE | Strangers in two countries | Clock time over a UAE waterfront | None, a letter with three small tasks | Hope | Will, "you" | New Year B | Fireworks, "where are you watching from" | Line of dialogue |
+| 5 Minutes Left in 2026. This One Is for You. | Five people nobody toasts | Countdown over a snowy town | A neighbour turns up with cupcakes | Being seen | Sarah, "you" | New Year A | Fireworks, "send them this" | Number |
 
-These two are close to each other. The next video must not be a lonely mother, a busy son and a trip home, and must not use this narrator or music.
+The first two are close to each other. The next video must not be a lonely mother, a busy son and a trip home, and must not use this narrator or music.
 
 **Every Sunday,** look at the last 30 videos as a reviewer would and answer:
 
