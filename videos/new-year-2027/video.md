@@ -7,7 +7,7 @@ Two different Shorts for SKT FunJosh, each planned for 11:55 PM on 31 December i
 | `u` | Dear America, It's 11:55 PM in the UAE | 0:39 | 2026-12-31 23:55 UAE | Will |
 | `f` | 5 Minutes Left in 2026. This One Is for You. | 0:55 | 2026-12-31 23:55 New York (2027-01-01 08:55 UAE) | Sarah |
 
-Status: drafts, waiting for the owner's yes.
+Status: approved by the owner and scheduled on 2026-12-31: [UAE](https://www.youtube.com/watch?v=Ijsp_j_JXYo), [USA](https://www.youtube.com/watch?v=0SFNL_NnaPc).
 
 ## UAE script
 
