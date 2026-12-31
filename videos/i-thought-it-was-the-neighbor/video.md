@@ -55,7 +55,8 @@ Emily's voice: Sarah (`EXAVITQu4vr4xnSDxMaL`). Music: a new guitar track made fo
 
 - **Title:** I Thought It Was the Neighbor #shorts
 - **Settings:** Public, not made for kids, AI-content label on
-- **Planned time:** 2027-01-02 05:00 UAE (2027-01-01 20:00 New York)
+- **Scheduled:** [on YouTube](https://www.youtube.com/watch?v=8WR9x6IFgT4) for 2027-01-02 05:00 UAE (2027-01-01 20:00 New York), after 6 hours without a reply
+- **Credits used:** 717
 - **Tags:** father's love, dad and daughter, father daughter story, nurse story, heartwarming story, emotional short film, family story, snow day, acts of love, kindness, short film, youtube shorts
 
 Description:
