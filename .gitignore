@@ -14,7 +14,7 @@ final*.mp4
 build.log
 end.png
 # The channel owner's own face: kept out of this public repository
-videos/*/clips/owner.mp4
+videos/*/clips/owner*.mp4
 videos/she-practiced-texting-you/clips/s14.mp4
 videos/*/unused/
 private/
