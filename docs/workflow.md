@@ -2,7 +2,7 @@
 
 ## Daily steps
 
-1. A scheduled task suggests ideas every day at 11:13 AM UAE time (3 a day; a weekly report and 5 ideas on Sundays).
+1. A scheduled task runs every day at 11:13 AM UAE time. It shows the idea chosen for the next slot in the month plan, or that day's 3 ideas if none is chosen. On Sundays it adds a weekly report.
 2. The channel owner picks one idea. **This is the first approval**, and the go-ahead to make the whole video.
 3. The agent writes the script, then **stops for the check before making**. No credits are spent until every answer is yes:
    - Does the script and the scene list pass every line of [YouTube guidelines](#youtube-guidelines)? Look at each child, drink, object and action in each scene.
@@ -25,10 +25,16 @@ Save credits, but never at the cost of quality:
 
 ### If the owner doesn't reply
 
-- **Ideas:** after 6 hours, the agent picks the strongest idea of that day's kind that also suits the owner's closing clip, and makes it.
-- **Final video:** it is always shown in the chat first. After 6 hours with no reply at all, the agent schedules that exact video for its slot in the weekly plan.
-- Any reply about the video, such as a change, a question or "wait", stops this. The agent then needs a clear yes.
-- Nothing goes out on silence if a check failed or YouTube asks the owner to verify.
+Changed by the owner on 2 January 2027: make and publish **only on their approval**. This replaces the earlier 6-hour rule.
+
+- **Ideas:** no reply means no video is made. Don't pick an idea for them.
+- **Final video:** no reply means it isn't published. Keep it ready and remind them once, with the next daily message.
+
+### Month plan, 3 January to 2 February 2027
+
+- The owner chooses one of three ideas for every day from a private page. The ideas stay out of this public repository until each video is made.
+- A chosen idea is a plan, not a go-ahead. The day before its slot, show the chosen idea and ask for a yes, then make it.
+- After they choose, tell them the credits needed for the whole month and the day the balance would run out.
 
 ### Comments, once a day
 
