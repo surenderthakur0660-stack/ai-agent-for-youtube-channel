@@ -57,7 +57,7 @@ Carol's voice: Matilda (`XrExE9yKIg1WjnnlVkGX`). Music: a new light jazz track m
 
 - **Title:** Mom, Stop Laughing So Loud! #shorts
 - **Settings:** Public, not made for kids, AI-content label on
-- **Planned time:** 2027-01-03 05:00 UAE (2027-01-02 20:00 New York)
+- **Scheduled:** [on YouTube](https://www.youtube.com/watch?v=sHUjkRVnhr4) for 2027-01-03 05:00 UAE (2027-01-02 20:00 New York)
 - **Credits used:** 739
 - **Tags:** mother's love, mom and daughter, mother daughter story, stand up comedy, funny mom, heartwarming story, emotional short film, family story, first show, mom laugh, short film, youtube shorts
 
