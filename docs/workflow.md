@@ -35,6 +35,7 @@ Save credits, but never at the cost of quality:
 The owner approved this on 1 January 2027. It runs with the daily ideas, before them, and is allowed in that run.
 
 1. Read the last 7 days of comments with Windsor.ai `get_data` (connector `youtube`; `comment_id`, `comment_author`, `comment_text`, `comment_reply_count`, `comment_video_id`). It is free. Use only the account whose `channel_id` is `UCdJfjoXYUfd4SBq4eLWTyiQ`. Skip comments that already have a reply, and the channel's own.
+   - Windsor.ai's list can be an hour or more old: it misses new comments and still shows answered ones as open. So before replying, always read the live list once with `vidiq_video_comments` (this channel, `order: time`, 20 comments, 5 credits), and reply only to comments with no reply there. If it fails, check `get_action_history` so nobody is answered twice.
 2. Hearts, emojis, thanks, short praise, greetings, simple blessings ("God bless you") and viewers saying where they watch from: reply without asking, with `youtube_reply_to_comment`. Short, warm, about that video.
    - **Language (owner's rule):** reply in the language and script the comment is written in: Hindi in Devanagari gets Hindi in Devanagari, Hinglish gets Hinglish, Spanish gets Spanish, Arabic gets Arabic. Mixed comments get the main language.
    - Only emojis, a name or a place: use the language of that viewer's earlier comments if known, otherwise English. Never guess a language from a name or country.
