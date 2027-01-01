@@ -146,6 +146,7 @@ Only these stay: English speech with Hindi subtitles, the watermark, the quality
 | 5 Minutes Left in 2026. This One Is for You. | Five people nobody toasts | Countdown over a snowy town | A neighbour turns up with cupcakes | Being seen | Sarah, "you" | New Year A | Fireworks, "send them this" | Number |
 | I Thought It Was the Neighbor | Dad and daughter, a nurse | A man cleans a car at dawn | The stranger is her dad | Mystery, humour, gratitude | Emily (Sarah), "I" | Guitar folk | She does the same for him, he smiles | Statement |
 | Mom, Stop Laughing So Loud! | Mom and daughter, first comedy show | A huge laugh in a movie theater | The laugh she hid for twelve years saves the show | Funny, warm | Carol (Matilda), "I" | Light jazz | Same theater seats, both laughing | Line of dialogue |
+| Grandpa's Map Had One Road Missing | Granddaughter and grandparents | A finger stops at a gap on a hand-drawn map | Grandma sent him the wrong way on purpose | Curious, romantic, funny | The characters, no narrator | Clarinet and strings waltz | The road gets its name on the map | Statement |
 
 The first two are close to each other. The next videos must not be a lonely mother, a busy son and a trip home, a secret helper found out, or use the narrators or music above.
 
@@ -207,6 +208,7 @@ The video must feel like one real film crew shot it, in order, in one place.
 **After making the clips**
 
 - Look at every clip next to the ones before and after it: same faces, clothes, room, light and props; natural movement; correct hands and readable text.
+- Anyone in a moving car wears a seat belt you can see, children first. If it doesn't show, don't use the picture.
 - Remake a clip that breaks the story. Don't hide it with a cut.
 
 **Before showing the final video**
