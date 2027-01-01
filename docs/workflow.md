@@ -35,7 +35,11 @@ Save credits, but never at the cost of quality:
 The owner approved this on 1 January 2027. It runs with the daily ideas, before them, and is allowed in that run.
 
 1. Read the last 7 days of comments with Windsor.ai `get_data` (connector `youtube`; `comment_id`, `comment_author`, `comment_text`, `comment_reply_count`, `comment_video_id`). It is free. Use only the account whose `channel_id` is `UCdJfjoXYUfd4SBq4eLWTyiQ`. Skip comments that already have a reply, and the channel's own.
-2. Hearts, emojis, thanks, short praise, greetings and viewers saying where they watch from: reply without asking, with `youtube_reply_to_comment`. Short, warm, about that video, in the viewer's language.
+2. Hearts, emojis, thanks, short praise, greetings and viewers saying where they watch from: reply without asking, with `youtube_reply_to_comment`. Short, warm, about that video.
+   - **Language (owner's rule):** reply in the language and script the comment is written in: Hindi in Devanagari gets Hindi in Devanagari, Hinglish gets Hinglish, Spanish gets Spanish, Arabic gets Arabic. Mixed comments get the main language.
+   - Only emojis, a name or a place: use the language of that viewer's earlier comments if known, otherwise English. Never guess a language from a name or country.
+   - If the meaning or the right wording in that language is not certain, show it to the owner first with an English translation.
+   - In the daily report, add an English translation of any reply that is not in English or Hindi.
 3. Questions, complaints, criticism, sad or personal stories, anything about health, money, religion or politics, and any comment that is not clearly simple: show the comment and a suggested reply, and post only after a yes.
 4. Spam, insults, links and requests for "sub for sub": no reply. Tell the owner. Never delete or hide a comment without being asked.
 5. Every reply is different. Never repeat one, add a link, ask for a subscription, share personal details, or pretend to have lived the story. At most 20 automatic replies a day, one per comment.
